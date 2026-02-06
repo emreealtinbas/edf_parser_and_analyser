@@ -6,8 +6,7 @@ Hi! I'm a **2nd-year Biomedical Engineering student**. I created this project to
 
 This repository contains a Python library I built from scratch to analyze **EDF (European Data Format)** files, which are commonly used for EEG recordings. It includes tools for parsing raw data, applying signal processing techniques, and even a basic algorithm to detect eye blinks!
 
-> **Note:** This is a learning project. While I've tried my best to ensure accuracy, there might be some bugs or edge cases I haven't caught yet. Feedback is always welcome!
-
+> **Note:** This is a learning project.
 ## 🚀 Features
 
 *   **EDF Parsing:** Reads headers and signal data directly from EDF files (converts digital values to physical units like µV).
